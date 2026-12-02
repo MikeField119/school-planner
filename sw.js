@@ -1,5 +1,5 @@
 // School Planner's offline cache (made by the web build; no data is kept here, only the app's own files)
-const CACHE = "school-planner-1.50.0-1f3f820";
+const CACHE = "school-planner-1.51.0-047ca69";
 const FILES = ["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png"];
 
 self.addEventListener("install", (event) => {
